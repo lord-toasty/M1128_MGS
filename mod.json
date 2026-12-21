@@ -1,0 +1,10 @@
+{
+    "id": "m1128_gun_system",
+    "name": "M1128 Stryker MGS",
+    "version": "0.1.0",
+    "author": "lordtoasty11141114",
+    "description": "Adds the M1128 Mobile Gun System to the Western Faction.",
+    "priority": 100,
+    "depends": [],
+    "entry": "main.gd"
+}
